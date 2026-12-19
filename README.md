@@ -1,5 +1,13 @@
-# 💫 About Me:
-I'm a passionate fullstack developer
+<h2> Hey there, I'm Harry👋</h2>
+<h3> 👨🏻‍💻 About Me </h3>
+
+- 🔭 I’m currently working on full-stack apps with .NET Core, Next.js, React, and React Native—enhanced with AI-assisted workflows.
+- 💼 I’m currently open to new full-stack / senior software engineering opportunities (remote).
+- 👯 I’m looking to collaborate on cross-platform apps, developer tools, and practical LLM integrations.
+- 🤝 I’m looking for help with LLM evaluation, cost/latency tuning, and offline-first mobile sync.
+- 🌱 I’m currently learning more about RAG pipelines, structured outputs, and agentic coding workflows.
+- 💬 Ask me about .NET Core APIs, React/Next.js, React Native, and AI-assisted development.
+- ⚡ Fun fact: Half of my bugs are one-line typos; the other half teach me a whole subsystem.
 
 
 ## 🌐 Socials:
@@ -12,4 +20,4 @@ I'm a passionate fullstack developer
 ![](https://streak-stats.demolab.com/?user=harold-ladrera&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=harold-ladrera&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+⭐️ From [Harry](https://github.com/harold-ladrera)
