@@ -15,6 +15,12 @@
 ![](https://github-readme-stats.shion.dev/api?username=harold-ladrera&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
 ![](https://streak-stats.demolab.com/?user=harold-ladrera&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=harold-ladrera&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+
+<!--<a href="https://github.com/harold-ladrera">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=harold-ladrera&theme=buefy&show_icons=true" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harold-ladrera&theme=buefy&layout=compact" />
+</a>-->
+
 ### 🌐 Socials:
 [![Gmail](https://img.shields.io/badge/Gmail-haroldladrera%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:haroldladrera@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-harold--ladrera-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harold-ladrera)
